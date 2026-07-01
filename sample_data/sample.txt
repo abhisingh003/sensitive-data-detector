@@ -1,0 +1,27 @@
+CONFIDENTIAL - INTERNAL USE ONLY
+
+Employee Onboarding Record
+
+Name: Rohan Sharma
+Employee ID: EMP-10234
+Email: rohan.sharma@examplecorp.com
+Phone: 9876543210
+Aadhaar Number: 2345 6789 1234
+PAN Number: ABCDE1234F
+
+Payroll Details:
+Bank Account Number: 123456789012
+IFSC Code: HDFC0001234
+
+System Access:
+api_key: sk-ExampleFakeKey1234567890abcdef
+password: TempPass@2026
+
+Note: This document contains proprietary and confidential information about
+internal compensation structures and must not be distributed outside the HR team.
+
+For payment verification, a test credit card number was used in the sandbox:
+4111 1111 1111 1111
+
+Trade secret: The Q3 product roadmap includes an unreleased feature codenamed "Falcon".
+Do not distribute this document outside the leadership team.

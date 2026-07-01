@@ -1,0 +1,4 @@
+EmployeeID,Name,Email,Phone,PAN,Notes
+EMP-1001,Anita Verma,anita.verma@examplecorp.com,9123456780,BXZPK7890Q,Confidential - salary review pending
+EMP-1002,Vikram Rao,vikram.rao@examplecorp.com,9988776655,QRSTU1234V,Regular update
+EMP-1003,Sana Khan,sana.khan@examplecorp.com,9012345678,LMNOP5678K,Internal use only - performance flag
